@@ -1,3 +1,5 @@
+# Development of the product has been stopped.
+
 # GreenHabits 🌱
 
 **GreenHabits** is a web app designed to help users build and track eco-friendly habits. Stay green, stay consistent! Built with **React**, **Tailwind CSS**, and **Firebase**, it’s fast, responsive, and easy to use.
@@ -20,7 +22,7 @@
 
 ## License
 
-This project is licensed under a propietary licence. See the [LICENSE](LICENSE.MD) file for details.  
+All software provided by this organization is distributed under the **GNU General Public License v3.0 (GPLv3)**, unless stated otherwise. Please check each repository's LICENSE file for full terms and details.
 
 ---
 
